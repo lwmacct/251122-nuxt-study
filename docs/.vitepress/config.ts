@@ -10,6 +10,7 @@ export default defineConfig({
     nav: [
       { text: "Home", link: "/" },
       { text: "Examples", link: "/markdown-examples" },
+      { text: "Vuetify 集成", link: "/vuetify-integration" },
       { text: "故障排除", link: "/troubleshooting" },
     ],
 
@@ -24,6 +25,7 @@ export default defineConfig({
       {
         text: "开发指南",
         items: [
+          { text: "Vuetify 集成", link: "/vuetify-integration" },
           { text: "故障排除", link: "/troubleshooting" },
         ],
       },
