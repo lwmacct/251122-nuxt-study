@@ -3,12 +3,11 @@ export default defineNuxtConfig({
   compatibilityDate: "2025-07-15",
   devtools: { enabled: true },
 
-  css: [
-    'vuetify/styles',
-    '@mdi/font/css/materialdesignicons.min.css'
-  ],
+  modules: ['vuetify-nuxt-module'],
 
-  build: {
-    transpile: ['vuetify']
+  vuetify: {
+    vuetifyOptions: {
+      // Vuetify options here
+    }
   }
 });
